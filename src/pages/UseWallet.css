@@ -1,0 +1,117 @@
+.use-wallet-layout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2rem;
+    align-items: start;
+}
+
+.use-wallet-form-container .card {
+    padding: 2rem;
+}
+
+.balance-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem;
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    border-radius: var(--radius-md);
+    margin-bottom: 2rem;
+}
+
+.balance-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.balance-display svg {
+    font-size: 1.5rem;
+    color: var(--success);
+}
+
+.balance-display .balance-label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.balance-display .balance-value {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.hold-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--warning);
+    padding: 0.5rem 0.75rem;
+    background: var(--warning-bg);
+    border-radius: var(--radius-sm);
+}
+
+.balance-after {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-md);
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.balance-after span:first-child {
+    color: var(--text-secondary);
+}
+
+.after-value {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.use-wallet-info .info-list {
+    padding-left: 0;
+}
+
+.use-wallet-info .info-list li {
+    display: block;
+    padding: 0.5rem 0;
+    border-bottom: none;
+}
+
+/* Debit Success */
+.debit-success .success-icon.debit {
+    background: rgba(245, 158, 11, 0.15);
+    color: var(--warning);
+}
+
+.debit-success h2 {
+    color: var(--warning);
+}
+
+.remaining-balance {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .use-wallet-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .use-wallet-info {
+        order: -1;
+    }
+
+    .balance-display {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
